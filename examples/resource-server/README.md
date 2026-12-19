@@ -15,7 +15,7 @@ mvn clean install
 mvn -f examples/resource-server/pom.xml clean verify
 ```
 
-The first command tests and installs toolkit `0.1.1` into the local Maven cache. The second builds the consumer JAR and runs 19 tests: 14 with a local RSA key and JWKS server, 5 with real Keycloak Testcontainers. Requests cross the security filter and an HTTP server on a random port; they do not use mock-injected security JWTs.
+The first command tests and installs toolkit `0.1.2` into the local Maven cache. The second builds the consumer JAR and runs 19 tests: 14 with a local RSA key and JWKS server, 5 with real Keycloak Testcontainers. Requests cross the security filter and an HTTP server on a random port; they do not use mock-injected security JWTs.
 
 | Check | Expected result |
 |---|---:|

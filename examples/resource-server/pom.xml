@@ -4,7 +4,7 @@
   <groupId>io.github.jihedbfr-art.examples</groupId><artifactId>resource-server-lab</artifactId><version>0.1.0-SNAPSHOT</version>
   <properties><java.version>17</java.version></properties>
   <dependencies>
-    <dependency><groupId>io.github.jihedbfr-art</groupId><artifactId>keycloak-toolkit-spring-boot-starter</artifactId><version>0.1.1</version></dependency>
+    <dependency><groupId>io.github.jihedbfr-art</groupId><artifactId>keycloak-toolkit-spring-boot-starter</artifactId><version>0.1.2</version></dependency>
     <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-web</artifactId></dependency>
     <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-oauth2-resource-server</artifactId></dependency>
     <dependency><groupId>com.fasterxml.jackson.core</groupId><artifactId>jackson-databind</artifactId></dependency>
