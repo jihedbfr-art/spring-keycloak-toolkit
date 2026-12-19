@@ -82,7 +82,7 @@ mvn clean install
 <dependency>
     <groupId>io.github.jihedbfr-art</groupId>
     <artifactId>keycloak-toolkit-spring-boot-starter</artifactId>
-    <version>0.1.1</version>
+    <version>0.1.2</version>
 </dependency>
 ```
 
