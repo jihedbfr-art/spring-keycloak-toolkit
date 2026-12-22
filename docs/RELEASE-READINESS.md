@@ -97,7 +97,7 @@ Le projet comprend 4 classes de tests unitaires et de contexte (6 cas de test au
 ### 3.2 Métadonnées POM
 - `name`, `description`, `url` : Présents et corrects.
 - `licenses` : Présent (`MIT License`) ⚠️ *(Le brief exige une licence Apache-2.0 pour la bibliothèque)*.
-- `developers` : Présent mais contient une adresse e-mail personnelle (`jihedbenarfa2026@gmail.com`) ⚠️ *(À retirer impérativement selon §0.2)*.
+- `developers` : Présent mais contient une adresse e-mail personnelle ⚠️ *(À retirer impérativement selon §0.2)*.
 - `scm` : Présent (`connection`, `developerConnection`, `url`).
 
 ### 3.3 Plugins de Build & Profil Release
