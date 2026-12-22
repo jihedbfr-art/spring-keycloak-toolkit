@@ -8,9 +8,6 @@ target/
 .project
 .classpath
 
-.claude/
-CLAUDE.md
-
 *.log
 .DS_Store
 
